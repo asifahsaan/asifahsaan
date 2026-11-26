@@ -12,3 +12,5 @@ Everything in `assets/` is generated, nothing is hand-drawn in an editor.
 
 The brain animation is a seamless 10 s loop (80 frames, every animated value uses an integer frequency).
 Figures are original illustrations: they are not patient data, dataset images or real brand logos.
+
+Logos in `tools/logos/` come from [simple-icons](https://github.com/simple-icons/simple-icons) (CC0 data). Python, PyTorch, TensorFlow and OpenCV marks belong to their owners and are used only to indicate the tools.

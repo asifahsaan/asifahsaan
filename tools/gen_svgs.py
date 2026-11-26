@@ -188,6 +188,13 @@ def icons():
     icon_wrap("repr", rep, "Representation learning")
 
 # ---------------------------------------------------------------- toolkit chips
+import re as _re
+def _logo(n):
+    s = open(os.path.join(ROOT, "tools", "logos", n + ".svg"), encoding="utf-8").read()
+    return _re.search(r'<path d="([^"]+)"', s).group(1)
+# Logos: simple-icons (CC0 data); the marks belong to their owners (Python, PyTorch, TensorFlow, OpenCV).
+LOGOS = {"Python": _logo("python"), "PyTorch": _logo("pytorch"), "TensorFlow": _logo("tensorflow"), "OpenCV": _logo("opencv"), "SQL": "db"}
+
 def chips(name, groups, W=940):
     from xml.sax.saxutils import escape as esc
     y, rows = 34, ""
@@ -196,13 +203,21 @@ def chips(name, groups, W=940):
         y += 14
         x = 26
         for it in items:
-            w = 24 + len(it) * 9.2
+            lg = LOGOS.get(it)
+            w = 24 + len(it) * 9.2 + (14 if lg else 0)
             if x + w > W - 26:
                 x = 26
                 y += 40
-            rows += (f'<rect x="{x}" y="{y}" width="{w:.0f}" height="30" rx="7" fill="{PANEL}" stroke="#36526d"/>'
-                     f'<circle cx="{x+13}" cy="{y+15}" r="3" fill="{CY}"/>'
-                     f'<text x="{x+24}" y="{y+20}" fill="#a5d8ef" font-family="{FONT}" font-size="13.5">{esc(it)}</text>')
+            if lg == "db":
+                mark = (f'<g fill="none" stroke="#A5D8EE" stroke-width="1.6"><ellipse cx="{x+14}" cy="{y+10}" rx="6" ry="2.6"/>'
+                        f'<path d="M{x+8} {y+10} v10 c0 3.5 12 3.5 12 0 v-10 M{x+8} {y+15} c0 3.5 12 3.5 12 0"/></g>')
+            elif lg:
+                mark = f'<g transform="translate({x+7},{y+6}) scale(.75)" fill="#A5D8EE"><path d="{lg}"/></g>'
+            else:
+                mark = f'<circle cx="{x+13}" cy="{y+15}" r="3" fill="{CY}"/>'
+            tx = x + (36 if lg else 24)
+            rows += (f'<rect x="{x}" y="{y}" width="{w:.0f}" height="30" rx="7" fill="{PANEL}" stroke="#36526d"/>{mark}'
+                     f'<text x="{tx}" y="{y+20}" fill="#a5d8ef" font-family="{FONT}" font-size="13.5">{esc(it)}</text>')
             x += w + 10
         y += 56
     H = y - 6
