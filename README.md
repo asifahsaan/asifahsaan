@@ -1,94 +1,134 @@
-<!-- Header Section -->
 <div align="center">
-  
-# Hi there! 👋 I'm Asif Ahsaan  
-### **Data Scientist | AI Educator | Open-Source Contributor**
 
-[![Visitors](https://komarev.com/ghpvc/?username=asifahsaan&label=Profile%20Views&color=blueviolet&style=flat)](https://github.com/asifahsaan)
-[![Portfolio](https://img.shields.io/badge/🌍_Portfolio-8A2BE2?style=flat&logo=react&logoColor=white)](https://asifahsaan.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/asifahsaan)
-[![Email](https://img.shields.io/badge/📧_Contact_Me-FF4088?style=flat&logo=protonmail&logoColor=white)](mailto:asifahsaan@protonmail.com)
-[![GitHub Followers](https://img.shields.io/github/followers/asifahsaan?label=Follow%20%40asifahsaan&style=social)](https://github.com/asifahsaan)
+<img src="assets/hero.gif" alt="A human brain containing a glowing spiral galaxy, with blue-white shooting stars flying into it and out of it: knowledge, learning, ideas" width="100%">
+
+<img src="assets/wordmark.svg" alt="ASIF AHSAN" width="100%">
+
+**AI Researcher & Machine Learning Educator**<br>
+Lecturer, The University of Lahore · Visiting Lecturer, FAST School of Management
+
+*Transforming knowledge into intelligence. Turning intelligence into innovation.*
+
+<a href="https://asifahsaan.github.io/ahsaanlabs/"><img src="assets/btn-labs.svg" alt="Ahsaan Labs" height="47"></a> <a href="https://asifahsaan.github.io/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="47"></a> <a href="mailto:asifahsaan1@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="47"></a>
+
+<img src="assets/divider.svg" alt="" width="100%">
 
 </div>
 
----
+## Featured: Ahsaan Labs
 
-## 🚀 **About Me**
-<p align="justify">
-I’m a passionate <strong>Data Scientist</strong> and <strong>AI Educator</strong> with expertise in machine learning, data analytics, and full-stack development. Currently shaping future tech leaders as a faculty member at <strong>University of Lahore</strong> and <strong>FAST-NU Lahore</strong>. When I'm not teaching, I build AI-driven solutions for real-world problems and contribute to open-source projects.
-</p>
+<a href="https://asifahsaan.github.io/ahsaanlabs/"><img src="assets/labs-card.svg" alt="Ahsaan Labs: interactive visual AI labs. Every calculation, step by step." width="100%"></a>
 
----
-
-## 🛠️ Tech Stack & Tools
-
-### Core Skills
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
----
-
-### Full Toolkit
-|        Category        |                           Technologies                           |
-|------------------------|-------------------------------------------------------------------|
-| **Machine Learning**   | Scikit-learn • Keras   • OpenCV   • Spark MLlib   • XGBoost • LightGBM |
-| **Data Analysis**      | NumPy • SciPy • Tableau • Power BI • Pandas • Matplotlib         |
-| **Databases**          | MySQL • PostgreSQL • MongoDB • Redis • Elasticsearch             |
-| **DevOps**             | Docker • Git • GitHub Actions • Jenkins • Kubernetes • Terraform |
-| **Frontend**           | React • JavaScript • HTML5 • CSS3 • Redux • Webpack              |
----
-
-## 🏆 **Featured Projects**
-#### **1. Sales Intelligence Platform** [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://python.org)
-- Built an end-to-end sales forecasting system with **93% accuracy** using Prophet and LSTM
-- Integrated Tableau dashboards for real-time business insights
-- **Tech Stack**: Python, TensorFlow, Tableau, AWS Redshift
-
-#### **2. Medical Image Classifier** [![Open In Colab](https://img.shields.io/badge/Open_in_Colab-F9AB00?style=flat&logo=google-colab&logoColor=white)](https://colab.research.google.com)
-- CNN model for detecting anomalies in X-ray images (95% recall)
-- Deployed as a Flask API with Docker containerization
-- **Tech Stack**: PyTorch, OpenCV, Docker, Flask
-
-#### **3. EduAI - Learning Analytics Platform** [![Research Paper](https://img.shields.io/badge/📄_Research_Paper-008080?style=flat)](https://example.com)
-- AI-powered system for predicting student performance
-- Won **Best Educational Tool** at AI Innovation Summit 2023
-- **Tech Stack**: Python, Scikit-learn, React, PostgreSQL
-
-[🔍 Explore All Projects →](https://github.com/asifahsaan?tab=repositories)
-
----
-
-## 📚 **Latest Blog Posts** *(Optional Section)*
-<!-- Uncomment and add your blog links -->
-<!-- - [Demystifying Transformers in NLP](https://yourblog.com) -->
-<!-- - [Building Scalable ML Pipelines with AWS](https://yourblog.com) -->
-<!-- - [Teaching AI: Bridging Academia and Industry](https://yourblog.com) -->
-
----
-
-## 🎯 **Current Focus**
-- 🔍 Researching **LLM applications in education**
-- 🛠️ Building open-source tools for **automated EDA**
-- 📊 Developing interactive ML courses for universities
-
----
-
-## 🌟 **Let's Collaborate!**
-I’m always open to:
-- 🤝 **Research partnerships** in AI/ML
-- 🎤 **Guest lectures** or **workshops**
-- 💡 **Consulting** on data-driven solutions
-
-📫 Reach out: [asifahsaan@protonmail.com](mailto:asifahsaan@protonmail.com) | [Schedule a Meeting](https://calendly.com/yourlink)
-
----
-## 📈 **GitHub Stats**
 <div align="center">
-  
-[![Asif's GitHub Stats](https://github-readme-stats.vercel.app/api?username=asifahsaan&show_icons=true&theme=radical&hide_title=true)](https://github.com/asifahsaan)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=asifahsaan&layout=compact&theme=radical&hide=html,css)](https://github.com/asifahsaan)
+
+<a href="https://asifahsaan.github.io/ahsaanlabs/dl/neural-network.html"><img src="assets/lab-nn.svg" alt="Neural Network lab" width="23%"></a> <a href="https://asifahsaan.github.io/ahsaanlabs/dl/cnn.html"><img src="assets/lab-cnn.svg" alt="CNN lab" width="23%"></a> <a href="https://asifahsaan.github.io/ahsaanlabs/dl/rnn.html"><img src="assets/lab-rnn.svg" alt="RNN lab" width="23%"></a> <a href="https://asifahsaan.github.io/ahsaanlabs/dl/lstm.html"><img src="assets/lab-lstm.svg" alt="LSTM and GRU lab" width="23%"></a>
+
+</div>
+
+Free, open-source visual lectures I built for my students: forward pass, backpropagation, convolution and recurrent gates, with every number computed on screen. Source: [asifahsaan/ahsaanlabs](https://github.com/asifahsaan/ahsaanlabs).
+
+<img src="assets/network.svg" alt="" width="100%">
+
+## About
+
+I teach Machine Learning and AI at the University of Lahore and visit FAST School of Management as a lecturer. My research focuses on reliable, generalisable and reproducible machine learning for real-world problems, with an MS in Data Science from FAST-NUCES. My interests span healthcare AI, medical imaging, computer vision, clinical NLP and time-series learning.
+
+```python
+class AIResearcher:
+    name = "Asif Ahsan"
+    education = "MS Data Science"
+    focus = ["Healthcare AI", "Trustworthy ML"]
+    mission = "Reliable and reproducible AI"
+    open_to = "PhD & research collaboration"
+```
+
+## Research Interests
+
+<table>
+<tr>
+<td width="33%"><img src="assets/icons/healthcare.svg" width="48" alt=""><br><b>Healthcare AI</b><br>Medical imaging and intelligent screening systems.</td>
+<td width="33%"><img src="assets/icons/vision.svg" width="48" alt=""><br><b>Computer Vision</b><br>Classification, segmentation and object detection.</td>
+<td width="33%"><img src="assets/icons/trust.svg" width="48" alt=""><br><b>Trustworthy ML</b><br>Robust evaluation, explainability and generalisation.</td>
+</tr>
+<tr>
+<td><img src="assets/icons/nlp.svg" width="48" alt=""><br><b>Clinical NLP &amp; Text Mining</b><br>Representation and analysis of textual information.</td>
+<td><img src="assets/icons/timeseries.svg" width="48" alt=""><br><b>Time-Series Learning</b><br>Forecasting and non-stationary patterns.</td>
+<td><img src="assets/icons/repr.svg" width="48" alt=""><br><b>Representation Learning</b><br>Deep learning and meaningful feature representations.</td>
+</tr>
+</table>
+
+## Selected Research & Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/projects/histopathology.svg" alt="Illustration of a histopathology patch being scanned" width="100%"><br>
+<b>Breast Cancer Detection from Histopathology</b><br>
+AlexNet, DenseNet and VGG compared on 277,524 patches from 162 patients.<br>
+<b>90.90%</b> accuracy · <b>90.50%</b> balanced accuracy<br>
+<sub>CNN · Medical imaging · research study, not clinically validated or deployed</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/projects/logo-detection.svg" alt="Illustration of detection boxes on a product shelf" width="100%"><br>
+<b>Brand Logo Detection with YOLOv5</b><br>
+Self-created dataset of 5,085 labelled images across eight brands.<br>
+Precision <b>0.988</b> · Recall <b>0.951</b> · mAP <b>0.982</b><br>
+<sub>Object detection · YOLOv5</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/projects/retina.svg" alt="Illustration of a retinal fundus image being scanned" width="100%"><br>
+<b>Cross-Dataset Diabetic Retinopathy Screening</b><br>
+A lightweight, domain-generalised deep learning framework.<br>
+<sub>Healthcare AI · Domain generalisation · manuscript in preparation</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/projects/forecasting.svg" alt="Illustration of a forecast with a confidence band" width="100%"><br>
+<b>Comparative Time-Series Forecasting</b> (MS thesis)<br>
+Statistical and machine-learning models for multi-store demand forecasting, evaluated with RMSE and RMSPE.<br>
+<sub>ARIMA · SARIMA · SARIMAX · XGBoost</sub>
+</td>
+</tr>
+</table>
+
+<sub>Figures above are original illustrations, not patient data or dataset images.</sub>
+
+## Research in Progress
+
+*Manuscripts in preparation, not yet published or accepted:*
+
+- **A Lightweight Domain-Generalised Deep Learning Framework for Cross-Dataset Diabetic Retinopathy Screening**, Ahsan, A.
+- **Active Learning Based Citation Context Analysis using Scholarly Big Data**, Riaz, A., Ahsan, A. & Safder, I.
+- **Store Sales Forecasting with Comparative Analysis**, Ahsan, A. & Irteza, S. M.
+
+## Research Toolkit
+
+<img src="assets/toolkit.svg" alt="Python, PyTorch, TensorFlow, OpenCV, SQL. Cross-validation, feature engineering, balanced accuracy, error analysis, reproducible ML, experiment tracking, model monitoring and validation." width="100%">
+
+## Honours
+
+<table>
+<tr>
+<td width="64"><img src="assets/trophy.svg" width="56" alt=""></td>
+<td><b>Best Supervisor Award, 2025</b><br>FIT EXPO · University of Lahore<br><sub>Excellence in supervising applied ML and data science projects.</sub></td>
+</tr>
+<tr>
+<td><img src="assets/cert.svg" width="56" alt=""></td>
+<td><b>Deep Learning Specialisation</b>, DeepLearning.AI, 2022<br><b>Generative AI in Higher Education</b>, PHEC &amp; iHub × University of Lahore, 2023</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+### Let's advance intelligence together.
+
+Open to PhD research opportunities, academic collaborations and applied AI research.
+
+<a href="mailto:asifahsaan1@gmail.com"><img src="assets/btn-email.svg" alt="Contact me" height="47"></a> <a href="https://github.com/asifahsaan"><img src="assets/btn-github.svg" alt="GitHub" height="47"></a> <a href="https://asifahsaan.github.io/ahsaanlabs/"><img src="assets/btn-labs.svg" alt="Ahsaan Labs" height="47"></a>
+
+**LEARN · RESEARCH · DISCOVER · REPEAT**
 
 </div>

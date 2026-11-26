@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8"><title>brain frame renderer</title>
+<style>html,body{margin:0;background:#050914}canvas{display:block}</style></head><body>
+<canvas id="c" width="1200" height="450"></canvas>
+<script>
+/* Neural Cosmos hero — deterministic, seamless-loop renderer.
+   render(u) draws one frame, u in [0,1). Every animated quantity uses integer
+   frequencies of u, so frame u=1 == frame u=0 (perfect loop).
+   ?auto=N posts N PNG frames to the local helper server (tools/build_hero.py). */
+const c=document.getElementById('c'),g=c.getContext('2d'),W=c.width,H=c.height,TAU=Math.PI*2;
+let seed=1369;function r(){seed=seed*16807%2147483647;return seed/2147483647}
+const CX=600,CY=196,SC=1.3;              /* brain centre / scale on canvas */
+const brain=new Path2D('M -185 12 C -204 -19 -186 -51 -169 -62 C -175 -88 -143 -113 -119 -111 C -104 -137 -67 -147 -39 -133 C -13 -154 25 -147 47 -135 C 78 -142 110 -124 124 -105 C 154 -111 180 -86 180 -62 C 211 -43 212 -7 192 15 C 196 42 167 65 143 67 C 135 92 105 102 73 91 C 59 110 36 114 12 103 C 10 122 10 138 6 150 L -16 146 C -20 128 -28 108 -34 92 C -62 103 -82 82 -93 73 C -130 81 -168 53 -185 12 Z');
+const cereb=new Path2D('M 14 100 C 30 134 100 138 134 98 C 124 78 96 72 70 84 C 50 78 28 82 14 100 Z');
+const shape=new Path2D();shape.addPath(brain);shape.addPath(cereb);
+const foldD=['M 24 104 C 55 119 96 119 124 99','M 31 112 C 62 127 100 125 128 105','M 44 121 C 70 131 104 125 130 110','M 8 128 Q 14 134 4 146','M -174 -27 C -145 -61 -109 -32 -129 -7 S -156 19 -129 40 S -94 11 -105 -15 S -109 -66 -79 -65 S -49 -30 -72 -10 S -88 24 -60 39','M -142 -87 C -117 -101 -101 -75 -82 -100 S -42 -122 -29 -95 S -55 -65 -28 -48 S -4 -13 -25 8 S -9 41 11 27','M -19 -133 C 7 -119 26 -136 41 -108 S 16 -74 35 -53 S 72 -43 61 -17 S 20 -3 34 21','M 67 -126 C 62 -100 109 -113 110 -83 S 77 -67 91 -42 S 140 -51 134 -20 S 92 2 110 26','M 141 -93 C 138 -70 182 -77 177 -43 S 145 -20 158 3 S 183 22 163 43','M -160 46 C -134 27 -131 67 -105 58 S -70 42 -54 63 S -19 78 -4 56 S 37 44 43 65','M -44 -30 Q -18 -20 -37 4 M 4 -88 Q 31 -100 30 -78 M 72 -70 Q 93 -89 104 -67','M 42 86 Q 57 58 79 70 T 120 48 M 47 96 Q 83 79 112 87 M 61 103 Q 81 89 97 97','M 21 50 C 39 24 60 49 79 30 S 102 31 121 45 S 143 56 152 39','M -96 70 C -80 55 -60 66 -45 52','M 100 -60 C 118 -50 126 -30 118 -10'];
+const folds=foldD.map(d=>new Path2D(d));
+/* nebula clouds [x,y,radius,hue] — saturated hues live ONLY inside the brain clip */
+const nebula=[[-125,-50,95,195],[-70,55,105,225],[-35,-85,100,265],[45,-25,110,295],[125,-45,95,326],[100,65,90,38],[-20,38,72,172],[10,-5,60,215]];
+const nodes=[];for(let i=0;i<4200;i++){let x=r()*430-215,y=r()*310-155;if(g.isPointInPath(shape,x,y)){let n=nebula.reduce((a,b)=>Math.hypot(x-a[0],y-a[1])<Math.hypot(x-b[0],y-b[1])?a:b);nodes.push({x,y,s:.3+r()*1.2,h:n[3]+(r()-.5)*35,p:r(),k:1+(r()*3|0)})}}
+const edges=[];for(let i=0;i<nodes.length;i+=4){let a=nodes[i],near=[];for(let j=i+1;j<nodes.length;j++){let b=nodes[j],d=(a.x-b.x)**2+(a.y-b.y)**2;if(d<420)near.push({j,d})}near.sort((a,b)=>a.d-b.d).slice(0,2).forEach(v=>edges.push([i,v.j,r()]))}
+/* spiral galaxy (two main arms + faint third) clipped to the brain */
+const galaxy=[];for(let i=0;i<3600;i++){let radius=6+Math.pow(r(),.8)*205,a=radius*.035+(i%3)*2.094+(r()-.5)*(.25+radius/420),x=Math.cos(a)*radius,y=Math.sin(a)*radius*.62-7;if(g.isPointInPath(shape,x,y))galaxy.push({x,y,h:radius<30?48:radius<70?305:radius<130?262:195,p:r(),s:r()*1.4+.15,k:1+(r()*2|0)})}
+const stars=Array.from({length:230},()=>({x:r()*W,y:r()*H,s:r()*1.05+.15,p:r(),k:1+(r()*2|0)}));
+/* shooting stars: first third come IN, the rest go OUT. integer n => seamless loop */
+const comets=Array.from({length:30},(_,i)=>({a:r()*TAU,p:r(),n:(i%3===2)?2:1,inward:i%2===0,d:230+r()*330,b:(r()-.5)*90,s:r()*1.4+.8}));
+function glow(x,y,rad,h,al,l1=73){let d=g.createRadialGradient(x,y,0,x,y,rad);d.addColorStop(0,`hsla(${h},100%,${l1}%,${al})`);d.addColorStop(.4,`hsla(${h},90%,50%,${al*.35})`);d.addColorStop(1,`hsla(${h},90%,30%,0)`);g.fillStyle=d;g.fillRect(x-rad,y-rad,rad*2,rad*2)}
+function pt(s,p){const v=s.inward?1-p:p,dist=24+s.d*v;return{x:CX+Math.cos(s.a)*dist*1.2,y:CY+Math.sin(s.a)*dist*.66+Math.sin(v*Math.PI)*s.b}}
+const sn=(u,k,p)=>(1+Math.sin(TAU*(k*u+p)))/2;
+function render(u){
+ g.setTransform(1,0,0,1,0,0);g.fillStyle='#050914';g.fillRect(0,0,W,H);
+ glow(CX,CY+4,360,215,.16);
+ for(const s of stars){g.fillStyle=`rgba(175,217,255,${.12+.4*sn(u,s.k,s.p)})`;g.beginPath();g.arc(s.x,s.y,s.s,0,TAU);g.fill()}
+ /* comet trails (blue-white only) */
+ for(const s of comets){const p=((s.p+u*s.n)%1+1)%1,a=Math.min(1,p*10,(1-p)*10);
+  for(let k=26;k>=0;k--){const q=Math.max(0,p-k*.0055),A=pt(s,q),B=pt(s,Math.max(0,q-.0055));g.strokeStyle=`rgba(120,208,255,${a*(1-k/27)*.75})`;g.lineWidth=.3+s.s*(1-k/27);g.beginPath();g.moveTo(A.x,A.y);g.lineTo(B.x,B.y);g.stroke()}
+  const P=pt(s,p);glow(P.x,P.y,13,205,a*.55);g.fillStyle=`rgba(224,247,255,${a})`;g.beginPath();g.arc(P.x,P.y,s.s*.75,0,TAU);g.fill()}
+ g.save();g.translate(CX,CY);g.scale(SC,SC);
+ g.fillStyle='#071022';g.fill(shape);
+ g.save();g.clip(shape);
+ /* depth shading so the brain reads as a volume */
+ let sh=g.createRadialGradient(-30,-40,10,0,0,230);sh.addColorStop(0,'rgba(20,50,95,.0)');sh.addColorStop(1,'rgba(2,6,18,.55)');g.fillStyle=sh;g.fillRect(-230,-170,460,330);
+ nebula.forEach((n,i)=>glow(n[0],n[1],n[2],n[3],.33+.08*Math.sin(TAU*(u+i/8))));
+ for(const e of edges){const a=nodes[e[0]],b=nodes[e[1]],v=sn(u,2,a.p);g.strokeStyle=`hsla(${a.h},95%,75%,${.07+.2*v})`;g.lineWidth=.5;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke();
+  if(e[2]>.88){const q=((u*2+e[2]*7)%1);g.fillStyle=`hsl(${a.h},100%,93%)`;g.beginPath();g.arc(a.x+(b.x-a.x)*q,a.y+(b.y-a.y)*q,1.2,0,TAU);g.fill()}}
+ for(const n of galaxy){const p=sn(u,n.k,n.p);g.fillStyle=`hsla(${n.h},100%,${70+25*p}%,${.25+.6*p})`;g.beginPath();g.arc(n.x,n.y,n.s,0,TAU);g.fill()}
+ for(const n of nodes){const p=sn(u,n.k+1,n.p);g.fillStyle=`hsla(${n.h},100%,${68+25*p}%,${.1+.85*p})`;g.beginPath();g.arc(n.x,n.y,n.s*(.6+.5*p),0,TAU);g.fill();
+  if(p>.9985){glow(n.x,n.y,9,n.h,.6);g.strokeStyle=`hsla(${n.h},100%,95%,.9)`;g.lineWidth=.6;g.beginPath();g.moveTo(n.x-3,n.y);g.lineTo(n.x+3,n.y);g.moveTo(n.x,n.y-3);g.lineTo(n.x,n.y+3);g.stroke()}}
+ for(const f of folds){g.strokeStyle='rgba(3,8,23,.72)';g.lineWidth=5.5;g.stroke(f);g.strokeStyle='rgba(143,196,244,.42)';g.lineWidth=.85;g.stroke(f)}
+ glow(-14,0,44,42,.15+.13*sn(u,1,0));
+ g.restore();
+ g.strokeStyle='#5b95c0';g.lineWidth=1;g.shadowColor='#38bdf8';g.shadowBlur=15;g.stroke(shape);g.shadowBlur=0;
+ g.restore();
+ g.setTransform(1,0,0,1,0,0);g.font='11px monospace';g.fillStyle='#7396b9';
+ g.textAlign='left';g.fillText('01 / KNOWLEDGE INPUT',28,30);
+ g.textAlign='right';g.fillText('03 / IDEAS & DISCOVERIES',W-28,30);
+ g.textAlign='center';g.fillText('02 / THE UNIVERSE WITHIN',CX,H-22);
+}
+window.render=render;
+const q=new URLSearchParams(location.search);
+if(q.has('auto')){(async()=>{const N=+q.get('auto');for(let i=0;i<N;i++){render(i/N);await fetch('/frame/'+i,{method:'POST',body:c.toDataURL('image/png')})}await fetch('/done',{method:'POST',body:'ok'})})()}
+else render(+(q.get('u')||0));
+</script></body></html>
