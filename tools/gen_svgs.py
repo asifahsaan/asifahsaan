@@ -34,7 +34,7 @@ def wordmark():
     glyph["F"] = lambda x: (f"M{x+4},{base} L{x+4},{top} L{x+42},{top} M{x+4},{mid} L{x+34},{mid}", 42)
     glyph["H"] = lambda x: (f"M{x+4},{top} L{x+4},{base} M{x+46},{top} L{x+46},{base} M{x+4},{mid} L{x+46},{mid}", 50)
     glyph["N"] = lambda x: (f"M{x+4},{base} L{x+4},{top} L{x+46},{base} L{x+46},{top}", 50)
-    word = "ASIF AHSAN"
+    word = "ASIF AHSAAN"
     gap = 30
     # measure
     total, pos = 0, []
@@ -77,7 +77,7 @@ def wordmark():
             f'{els.replace(chr(34)+"el"+chr(34), chr(34)+"el"+chr(34))}'
             f'<line x1="{W/2-90}" y1="170" x2="{W/2+90}" y2="170" stroke="{LINE}" stroke-width="1"/>'
             f'<circle r="2.4" cy="170" fill="{CY}"><animate attributeName="cx" values="{W/2-90};{W/2+90};{W/2-90}" dur="6s" repeatCount="indefinite"/></circle>')
-    save("wordmark.svg", svg(W, H, body, defs, "ASIF AHSAN: wordmark with an atomic A"))
+    save("wordmark.svg", svg(W, H, body, defs, "ASIF AHSAAN: wordmark with an atomic A"))
 
 # ---------------------------------------------------------------- neural network divider
 def network(name="network.svg", W=960, H=130):

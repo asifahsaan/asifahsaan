@@ -2,7 +2,7 @@
 
 <img src="assets/hero.gif" alt="A human brain containing a glowing spiral galaxy, with blue-white shooting stars flying into it and out of it: knowledge, learning, ideas" width="100%">
 
-<img src="assets/wordmark.svg" alt="ASIF AHSAN" width="100%">
+<img src="assets/wordmark.svg" alt="ASIF AHSAAN" width="100%">
 
 **AI Researcher & Machine Learning Educator**<br>
 Lecturer, The University of Lahore · Visiting Lecturer, FAST School of Management
@@ -35,7 +35,7 @@ I teach Machine Learning and AI at the University of Lahore and visit FAST Schoo
 
 ```python
 class AIResearcher:
-    name = "Asif Ahsan"
+    name = "Asif Ahsaan"
     education = "MS Data Science"
     focus = ["Healthcare AI", "Trustworthy ML"]
     mission = "Reliable and reproducible AI"
@@ -98,9 +98,9 @@ Statistical and machine-learning models for multi-store demand forecasting, eval
 
 *Manuscripts in preparation, not yet published or accepted:*
 
-- **A Lightweight Domain-Generalised Deep Learning Framework for Cross-Dataset Diabetic Retinopathy Screening**, Ahsan, A.
-- **Active Learning Based Citation Context Analysis using Scholarly Big Data**, Riaz, A., Ahsan, A. & Safder, I.
-- **Store Sales Forecasting with Comparative Analysis**, Ahsan, A. & Irteza, S. M.
+- **A Lightweight Domain-Generalised Deep Learning Framework for Cross-Dataset Diabetic Retinopathy Screening**, Ahsaan, A.
+- **Active Learning Based Citation Context Analysis using Scholarly Big Data**, Riaz, A., Ahsaan, A. & Safder, I.
+- **Store Sales Forecasting with Comparative Analysis**, Ahsaan, A. & Irteza, S. M.
 
 ## Research Toolkit
 
