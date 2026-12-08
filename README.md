@@ -9,7 +9,7 @@ Lecturer, The University of Lahore · Visiting Lecturer, FAST School of Manageme
 
 *Transforming knowledge into intelligence. Turning intelligence into innovation.*
 
-<a href="https://asifahsaan.github.io/ahsaanlabs/"><img src="assets/btn-labs.svg" alt="Ahsaan Labs" height="47"></a> <a href="https://asifahsaan.github.io/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="47"></a> <a href="mailto:asifahsaan1@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="47"></a>
+<a href="https://ahsaanlabs.github.io/"><img src="assets/btn-labs.svg" alt="Ahsaan Labs" height="47"></a> <a href="https://asifahsaan.github.io/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="47"></a> <a href="mailto:asifahsaan1@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="47"></a>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -17,15 +17,15 @@ Lecturer, The University of Lahore · Visiting Lecturer, FAST School of Manageme
 
 ## Featured: Ahsaan Labs
 
-<a href="https://asifahsaan.github.io/ahsaanlabs/"><img src="assets/labs-card.svg" alt="Ahsaan Labs: interactive visual AI labs. Every calculation, step by step." width="100%"></a>
+<a href="https://ahsaanlabs.github.io/"><img src="assets/labs-card.svg" alt="Ahsaan Labs: interactive visual AI labs. Every calculation, step by step." width="100%"></a>
 
 <div align="center">
 
-<a href="https://asifahsaan.github.io/ahsaanlabs/dl/neural-network.html"><img src="assets/lab-nn.svg" alt="Neural Network lab" width="23%"></a> <a href="https://asifahsaan.github.io/ahsaanlabs/dl/cnn.html"><img src="assets/lab-cnn.svg" alt="CNN lab" width="23%"></a> <a href="https://asifahsaan.github.io/ahsaanlabs/dl/rnn.html"><img src="assets/lab-rnn.svg" alt="RNN lab" width="23%"></a> <a href="https://asifahsaan.github.io/ahsaanlabs/dl/lstm.html"><img src="assets/lab-lstm.svg" alt="LSTM and GRU lab" width="23%"></a>
+<a href="https://ahsaanlabs.github.io/dl/neural-network.html"><img src="assets/lab-nn.svg" alt="Neural Network lab" width="23%"></a> <a href="https://ahsaanlabs.github.io/dl/cnn.html"><img src="assets/lab-cnn.svg" alt="CNN lab" width="23%"></a> <a href="https://ahsaanlabs.github.io/dl/rnn.html"><img src="assets/lab-rnn.svg" alt="RNN lab" width="23%"></a> <a href="https://ahsaanlabs.github.io/dl/lstm.html"><img src="assets/lab-lstm.svg" alt="LSTM and GRU lab" width="23%"></a>
 
 </div>
 
-Free, open-source visual lectures I built for my students: forward pass, backpropagation, convolution and recurrent gates, with every number computed on screen. Source: [asifahsaan/ahsaanlabs](https://github.com/asifahsaan/ahsaanlabs).
+Free, open-source visual lectures I built for my students: forward pass, backpropagation, convolution and recurrent gates, with every number computed on screen. Source: [asifahsaan/ahsaanlabs](https://github.com/ahsaanlabs/ahsaanlabs.github.io).
 
 <img src="assets/network.svg" alt="" width="100%">
 
@@ -127,7 +127,7 @@ Statistical and machine-learning models for multi-store demand forecasting, eval
 
 Open to PhD research opportunities, academic collaborations and applied AI research.
 
-<a href="mailto:asifahsaan1@gmail.com"><img src="assets/btn-email.svg" alt="Contact me" height="47"></a> <a href="https://github.com/asifahsaan"><img src="assets/btn-github.svg" alt="GitHub" height="47"></a> <a href="https://asifahsaan.github.io/ahsaanlabs/"><img src="assets/btn-labs.svg" alt="Ahsaan Labs" height="47"></a>
+<a href="mailto:asifahsaan1@gmail.com"><img src="assets/btn-email.svg" alt="Contact me" height="47"></a> <a href="https://github.com/asifahsaan"><img src="assets/btn-github.svg" alt="GitHub" height="47"></a> <a href="https://ahsaanlabs.github.io/"><img src="assets/btn-labs.svg" alt="Ahsaan Labs" height="47"></a>
 
 **LEARN · RESEARCH · DISCOVER · REPEAT**
 
